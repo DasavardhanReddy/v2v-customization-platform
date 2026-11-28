@@ -1,7 +1,7 @@
 const announcements = [
     {
         id: 1,
-        image: "/images/offers/nexon-alloy.jpg",
+       image: "/images/offers/alloy-wheel-2.png",
         badge: "🔥 TODAY'S OFFER",
         title: "Nexon Alloy Wheels",
         subtitle: "Premium LED Package",
@@ -12,7 +12,7 @@ const announcements = [
 
     {
         id: 2,
-        image: "/images/offers/thar-lift-kit.jpg",
+        image: "/images/offers/thar-tools-1.png",
         badge: "🔥 LIMITED OFFER",
         title: "Mahindra Thar Lift Kit",
         subtitle: "Off-Road Suspension",
@@ -23,7 +23,7 @@ const announcements = [
 
     {
         id: 3,
-        image: "/images/offers/creta-light.jpg",
+        image: "/images/offers/creta-light-1.png",
         badge: "⭐ BEST SELLER",
         title: "Hyundai Creta LED Lights",
         subtitle: "Premium DRL Package",
@@ -34,7 +34,7 @@ const announcements = [
 
     {
         id: 4,
-        image: "/images/offers/seltos-bodykit.jpg",
+        image: "/images/offers/seltos-bamper-1.png",
         badge: "🚗 NEW ARRIVAL",
         title: "Kia Seltos Body Kit",
         subtitle: "Sports Edition",
@@ -45,7 +45,7 @@ const announcements = [
 
     {
         id: 5,
-        image: "/images/offers/city-alloy.jpg",
+        image: "/images/offers/honda-city-alloy-1.png",
         badge: "🔥 HOT DEAL",
         title: "Honda City Alloy Wheels",
         subtitle: "Diamond Cut Finish",

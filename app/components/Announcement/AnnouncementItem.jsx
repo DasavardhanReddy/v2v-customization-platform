@@ -10,7 +10,7 @@ export default function AnnouncementItem({
 }) {
     return (
         <div
-            className={`
+        className={`
         relative
         overflow-hidden
         rounded-3xl
@@ -22,6 +22,7 @@ export default function AnnouncementItem({
         duration-500
         ${isVisible ? "opacity-100 scale-100" : "opacity-0 scale-[0.98]"}
     `}
+             
         >
             {/* Background Image */}
             <OfferImage
