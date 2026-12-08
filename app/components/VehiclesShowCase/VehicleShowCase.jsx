@@ -1,5 +1,6 @@
 import PopularVehicles from "./data/common/PopularVehicles";
 import TrendingCategories from "./data/common/categories/TrendingCategories";
+import TrendingProducts from "./data/common/Products/TredingProducts";
 
 
 export default function VehicleShowcase() {
@@ -16,6 +17,7 @@ export default function VehicleShowcase() {
             <PopularVehicles />
 
             <TrendingCategories />
+            <TrendingProducts/>
 
             
         </section>

@@ -18,14 +18,19 @@ import Navbar from "./components/Navbar/Navbar";
 import AnnouncementBar from "./components/Announcement/AnnouncementBar";
 import SearchSection from "./components/SearchDesign/SearchSection";
 import VehicleShowCase from "./components/VehiclesShowCase/VehicleShowCase";
-
+import WhyToChoose from "./components/WhytochooseV2V/WhyToChoose"
+import CustomerStories from "./components/CustomerStories/CustomerStories";
+import Footer from "./components/Footer/Footer";
 export default function Home() {
     return (
         <>
             <Navbar />
             <AnnouncementBar />
             <SearchSection />
-            <VehicleShowCase />
+            <VehicleShowCase/>
+            <WhyToChoose/>
+            <CustomerStories />
+            <Footer/>
         </>
     );
 }

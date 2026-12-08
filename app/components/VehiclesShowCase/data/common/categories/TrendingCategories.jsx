@@ -64,14 +64,10 @@
 import Link from "next/link";
 import categories from "../../categories";
 import CategoryGrid from "./CategoryGrid";
-
 export default function TrendingCategories() {
-
     return (
         <section className="space-y-6">
-
-            <div className="flex justify-between items-center">
-
+            <div className="flex justify-between items-center"> 
                 <div>
                     <h2 className="text-2xl font-bold">
                         🔥 Trending Categories
