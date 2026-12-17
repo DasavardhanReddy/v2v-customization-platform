@@ -11,7 +11,7 @@ const navLinks = [
     },
     {
         name:"Vehicle",
-        href: "/vehicle",
+        href: "/vehicles",
     },
     {
         name:" Workshop",
